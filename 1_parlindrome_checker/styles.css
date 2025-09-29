@@ -1,0 +1,90 @@
+* {
+  box-sizing: border-box;
+}
+:root {
+  --background-color: #1e1e1e;
+  --main-color: #efefef;
+  --accent-color: rgba(54, 177, 169, 0.933);
+  --assist-color: rgba(54, 177, 134, 0.933);
+}
+body {
+  background-color: var(--background-color);
+}
+
+main {
+  width: 400px;
+  margin: 200px auto;
+}
+
+h1 {
+  text-align: center;
+  color: var(--main-color);
+}
+
+#card {
+  background-color: var(--main-color);
+  padding: 20px 40px;
+  border-radius: 16px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: 0px 3px 30px 0px var(--accent-color);
+}
+#card div:not(#input) {
+  text-align: center;
+}
+
+#input {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 13px;
+}
+
+#text-input {
+  background-color: var(--main-color);
+  width: 200px;
+  border: none;
+  border-bottom: 3px solid var(--accent-color);
+}
+
+#check-btn {
+  width: 70px;
+  height: 34px;
+  border-radius: 12px;
+  border: none;
+  background-color: var(--accent-color);
+  color: var(--main-color);
+  font-weight: bold;
+  padding-top: 2px;
+  cursor: pointer;
+}
+#check-btn:hover {
+  border: 2px solid var(--accent-color);
+  background-color: var(--main-color);
+  color: var(--accent-color);
+}
+#result {
+  font-size: 1.6em;
+}
+
+#tips {
+  margin-top: 30px;
+  color: var(--accent-color);
+  display: flex;
+  justify-content: space-around;
+}
+#tips div {
+  width: 70%;
+}
+#tips span {
+  font-size: 1.4em;
+  position: relative;
+  left: 14px;
+  /* top: 20px; */
+  border-radius: 10px;
+  box-shadow: 0px 3px 10px 0px var(--accent-color);
+  align-self: center;
+
+  padding: 16px 0;
+}

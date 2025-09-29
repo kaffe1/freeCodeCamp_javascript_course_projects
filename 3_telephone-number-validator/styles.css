@@ -1,0 +1,65 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  text-align: center;
+}
+
+.phone-outer {
+  width: 250px;
+  background-color: black;
+  border-radius: 10px;
+  margin: auto;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px 0 10px 0;
+}
+.phone-inner {
+  width: 220px;
+  height: 340px;
+  background-color: rgb(229, 225, 225);
+  padding: 0 16px;
+  border-radius: 4px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.eyebrown {
+  width: 60px;
+  height: 12px;
+  border-radius: 10px;
+  background-color: black;
+  margin: 5px auto 10px auto;
+}
+#user-input {
+  width: 100%;
+  height: 24px;
+  margin: 10px 0;
+}
+#results-div {
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+}
+
+.btn-ctn {
+  width: 220px;
+  margin-top: 6px;
+
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+button {
+  width: 70px;
+  height: 36px;
+  border-radius: 5px;
+  font-size: 15px;
+  cursor: pointer;
+}
+button:hover {
+  background-color: rgb(192, 191, 191);
+}

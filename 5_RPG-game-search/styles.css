@@ -1,0 +1,77 @@
+* {
+  box-sizing: border-box;
+}
+header {
+  text-align: center;
+}
+
+.card {
+  width: 400px;
+  height: 600px;
+  border: 2px solid black;
+  margin: 0 auto;
+  border-radius: 40px;
+  padding-top: 20px;
+}
+.search {
+  text-align: center;
+}
+#search-button {
+  width: 80px;
+  height: 40px;
+  border-radius: 40px;
+  border: 1px solid black;
+  background-color: white;
+  margin-left: 10px;
+}
+#search-button:hover {
+  background-color: rgb(79, 140, 108);
+  color: white;
+  border: 1px solid rgba(0, 0, 0, 0);
+  cursor: pointer;
+  transition: all 0.15s;
+}
+#search-input {
+  width: 200px;
+  height: 40px;
+  border-radius: 40px;
+  border: 1px solid black;
+  padding-left: 14px;
+}
+
+.result {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 18px;
+}
+.table {
+  margin: 0 auto;
+  margin-top: 20px;
+  border-spacing: 8px 8px;
+}
+.table td {
+  /* border: 1px solid black; */
+  border-radius: 12px;
+  padding: 5px 30px;
+  gap: 10px;
+  background-color: rgb(79, 140, 108);
+  color: white;
+}
+#types {
+  padding-top: 8px;
+}
+.type {
+  margin: 0 4px;
+  border-radius: 8px;
+  padding: 4px 12px;
+  background-color: rgb(241, 201, 152);
+  color: black;
+}
+#creature-name {
+  font-size: 20px;
+  font-weight: bold;
+  color: rgb(218, 35, 35);
+}
+.title {
+  font-size: 18px;
+}

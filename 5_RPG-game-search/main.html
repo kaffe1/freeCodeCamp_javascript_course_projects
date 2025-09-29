@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>RPG Creature Search</title>
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>RPG Creature Search</h1>
+    </header>
+    <body>
+      <div class="card">
+        <div class="search">
+          <p class="title">Search for Creature Name or ID:</p>
+          <input
+            id="search-input"
+            type="text"
+            placeholder="Search..."
+            required
+          />
+          <button id="search-button">Search</button>
+        </div>
+        <div class="result">
+          <span id="creature-name"></span>
+          <span id="creature-id"></span>
+          <br />
+          <span><strong>weight:</strong> <span id="weight"></span></span>
+          <span>|</span>
+          <span><strong>height:</strong> <span id="height"></span></span>
+          <br />
+          <div >------------<strong>types</strong>------------<div id="types"></div></div>
+          <table class="table">
+            <colgroup>
+    <col style="width: 70%;">
+    <col style="width: 30%;">
+            <tr>
+              <th>Base</th>
+              <th>Stats</th>
+            </tr>
+            <tr>
+              <td>HP</td>
+              <td id="hp">xx</td>
+            </tr>
+            <tr>
+              <td>Attack</td>
+              <td id="attack">xx</td>
+            </tr>
+            <tr>
+              <td>Defense</td>
+              <td id="defense">xx</td>
+            </tr>
+            <tr>
+              <td>Sp.Attack</td>
+              <td id="special-attack">xx</td>
+            </tr>
+            <tr>
+              <td>Sp.Defense</td>
+              <td id="special-defense">xx</td>
+            </tr>
+            <tr>
+              <td>Speed</td>
+              <td id="speed">xx</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+    </body>
+
+    <script src="script.js"></script>
+  </body>
+</html>
